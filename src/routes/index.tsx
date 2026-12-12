@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { useEffect, useRef } from "react";
 import { ArrowDown, ArrowUpRight, Code2, Gauge, Mail, Smartphone, Sparkles } from "lucide-react";
 import { BrandName } from "@/components/brand-name";
 import { Reveal } from "@/components/reveal";
@@ -80,6 +81,15 @@ const projects = [
 ];
 
 function Index() {
+  const videoRef = useRef<HTMLVideoElement>(null);
+
+  useEffect(() => {
+    const v = videoRef.current;
+    if (!v) return;
+    v.playbackRate = 1.5;
+    if (v.currentTime < 3) v.currentTime = 3.5;
+  }, []);
+
   return (
     <div className="relative isolate min-h-screen overflow-x-clip bg-background text-foreground">
       <div aria-hidden="true" className="bg-page-wash pointer-events-none fixed inset-0 -z-10" />
@@ -110,11 +120,7 @@ function Index() {
                 playsInline
                 preload="auto"
                 aria-label="Syed Abdul Wahab"
-                onCanPlay={(e) => {
-                  const v = e.currentTarget;
-                  v.playbackRate = 1.5;
-                  v.currentTime = 3.5;
-                }}
+                ref={videoRef}
               />
             </div>
 
