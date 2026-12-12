@@ -5,8 +5,7 @@ export const profile = {
   role: "Student & Web Developer",
   // Text written as the signature across the name.
   signature: "Syed",
-  // Placeholder contact details: replace with the real ones.
-  linkedin: "https://www.linkedin.com/",
-  whatsapp: "https://wa.me/",
-  email: "hello@example.com",
+  linkedin: "https://www.linkedin.com/in/syed-abdul-wahab-328b32330",
+  whatsapp: "https://wa.me/919640329000",
+  email: "syedabdulwahabx@gmail.com",
 };

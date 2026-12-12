@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { ArrowDown, ArrowUpRight, Code2, Gauge, Mail, Smartphone, Sparkles } from "lucide-react";
 import { BrandName } from "@/components/brand-name";
 import { Reveal } from "@/components/reveal";
+import { LogoOrbit } from "@/components/logo-orbit";
 import { SiteHeader } from "@/components/site-header";
 import { LinkedinIcon, WhatsappIcon } from "@/components/social-icons";
 import { profile } from "@/lib/profile";
@@ -88,7 +89,8 @@ function Index() {
         {/* Intro */}
         <section className="relative flex min-h-svh items-center justify-center px-5 pb-20 pt-32">
           <div className="relative mx-auto flex max-w-5xl flex-col items-center text-center">
-            <h1 className="animate-rise" style={{ animationDelay: "0.25s" }}>
+            <LogoOrbit />
+            <h1 className="animate-rise mt-6" style={{ animationDelay: "0.25s" }}>
               <BrandName className="text-[clamp(2.5rem,12vw,9rem)]" />
             </h1>
 
