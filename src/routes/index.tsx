@@ -264,10 +264,10 @@ function Index() {
         </section>
       </main>
 
-      <footer className="relative isolate -mt-20 px-5 pb-8 pt-20 sm:-mt-28 sm:pt-28">
+      <footer className="relative isolate -mt-20 px-5 pb-8 pt-10 sm:-mt-28 sm:pt-12">
         <div aria-hidden="true" className="foot-veil pointer-events-none absolute inset-x-0 bottom-0 -z-10" />
-        <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 sm:flex-row">
-          <BrandName className="text-xl" />
+        <div className="mx-auto flex max-w-6xl flex-col items-center justify-center gap-3 text-center">
+          <BrandName className="text-2xl sm:text-3xl" />
           <p className="text-sm text-muted-foreground">
             © {new Date().getFullYear()} Abdul Wahab. All rights reserved.
           </p>
