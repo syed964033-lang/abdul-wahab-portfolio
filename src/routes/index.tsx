@@ -88,19 +88,24 @@ function Index() {
       <main>
         {/* Intro */}
         <section className="relative flex min-h-svh items-center justify-center px-5 pb-20 pt-32">
-          <div aria-hidden="true" className="absolute inset-0 -z-10 overflow-hidden">
-            <video
-              className="size-full object-cover"
-              src={introVideo.url}
-              autoPlay
-              muted
-              loop
-              playsInline
-              preload="auto"
-            />
-            <div className="bg-video-veil absolute inset-0" />
-          </div>
           <div className="relative mx-auto flex max-w-5xl flex-col items-center text-center">
+            <div
+              className="animate-rise relative mb-8 rounded-full p-1.5 bg-sky-gradient shadow-sky"
+              style={{ animationDelay: "0.1s" }}
+            >
+              <div className="size-40 overflow-hidden rounded-full border-4 border-background sm:size-52">
+                <video
+                  className="size-full object-cover"
+                  src={introVideo.url}
+                  autoPlay
+                  muted
+                  loop
+                  playsInline
+                  preload="auto"
+                  aria-label="Syed Abdul Wahab"
+                />
+              </div>
+            </div>
 
             <h1 className="animate-rise" style={{ animationDelay: "0.25s" }}>
               <BrandName className="text-[clamp(2.5rem,12vw,9rem)]" />
