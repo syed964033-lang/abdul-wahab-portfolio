@@ -2,6 +2,18 @@ import type { SVGProps } from "react";
 import { cn } from "@/lib/utils";
 import { profile } from "@/lib/profile";
 
+export function GmailIcon(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg viewBox="0 0 48 48" aria-hidden="true" {...props}>
+      <path fill="var(--brand-g-blue)" d="M6 38h7V22L4 15v20a3 3 0 0 0 2 3Z" />
+      <path fill="var(--brand-g-green)" d="M35 38h7a3 3 0 0 0 2-3V15l-9 7Z" />
+      <path fill="var(--brand-g-yellow)" d="M35 12v10l9-7v-3c0-3.7-4.2-5.8-7.2-3.6Z" />
+      <path fill="var(--brand-g-red)" d="M13 22V12l11 8.3L35 12v10l-11 8.3Z" />
+      <path fill="var(--brand-g-darkred)" d="M4 12v3l9 7V12l-1.8-1.6C8.2 8.2 4 10.3 4 12Z" />
+    </svg>
+  );
+}
+
 export function LinkedinIcon(props: SVGProps<SVGSVGElement>) {
   return (
     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" {...props}>
@@ -19,28 +31,33 @@ export function WhatsappIcon(props: SVGProps<SVGSVGElement>) {
 }
 
 const items = [
-  { label: "LinkedIn", href: profile.linkedin, Icon: LinkedinIcon },
-  { label: "WhatsApp", href: profile.whatsapp, Icon: WhatsappIcon },
+  { label: "LinkedIn", href: profile.linkedin, Icon: LinkedinIcon, color: "text-[var(--brand-linkedin)]" },
+  { label: "WhatsApp", href: profile.whatsapp, Icon: WhatsappIcon, color: "text-[var(--brand-whatsapp)]" },
 ];
 
-/** White icons on sky-blue circles that lift, spin slightly and pulse on hover. */
-export function SocialLinks({ className, large = false }: { className?: string; large?: boolean }) {
+/** Branded header badges share the same logos as the floating contact badges. */
+export function SocialLinks({ className, large = false, branded = false }: { className?: string; large?: boolean; branded?: boolean }) {
+  const links = branded
+    ? [...items, { label: "Gmail", href: `mailto:${profile.email}`, Icon: GmailIcon, color: "" }]
+    : items;
   return (
     <ul className={cn("flex items-center gap-2", className)}>
-      {items.map(({ label, href, Icon }, i) => (
+      {links.map(({ label, href, Icon, color }, i) => (
         <li key={label}>
           <a
             href={href}
-            target="_blank"
+            target={href.startsWith("mailto:") ? undefined : "_blank"}
             rel="noopener noreferrer"
             aria-label={label}
+            title={label}
             style={{ animationDelay: `${i * 0.8}s` }}
             className={cn(
-              "animate-ring bg-sky-gradient shadow-soft grid shrink-0 place-items-center rounded-full text-primary-foreground transition-transform duration-300 hover:-translate-y-1 hover:rotate-12 hover:scale-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
+              "grid shrink-0 place-items-center rounded-full transition-transform duration-300 hover:-translate-y-1 hover:rotate-12 hover:scale-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
+              branded ? cn("bg-card shadow-soft", color) : "animate-ring bg-sky-gradient shadow-soft text-primary-foreground",
               large ? "size-12" : "size-9 sm:size-10",
             )}
           >
-            <Icon className={large ? "size-6" : "size-[1.05rem] sm:size-5"} />
+            <Icon className={large ? "size-6" : branded ? "size-6" : "size-[1.05rem] sm:size-5"} />
           </a>
         </li>
       ))}

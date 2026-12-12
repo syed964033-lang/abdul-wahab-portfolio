@@ -11,7 +11,7 @@ export function SiteHeader() {
         aria-label="Main"
         className="animate-blur-in flex w-full items-center justify-center px-4 pb-3 pt-6 md:grid md:grid-cols-[1fr_auto_1fr] md:gap-4 md:px-8 md:pt-7"
       >
-        <SocialLinks className="hidden justify-self-start md:flex" />
+        <SocialLinks branded className="hidden justify-self-start md:flex" />
 
         <Link
           to="/"

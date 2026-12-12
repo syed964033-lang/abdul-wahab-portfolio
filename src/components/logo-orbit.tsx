@@ -1,21 +1,9 @@
 import logo from "@/assets/logo.png.asset.json";
 import { profile } from "@/lib/profile";
-import { LinkedinIcon, WhatsappIcon } from "@/components/social-icons";
-
-function GmailIcon() {
-  return (
-    <svg viewBox="0 0 48 48" aria-hidden="true" className="size-full">
-      <path fill="var(--brand-g-blue)" d="M6 38h7V22L4 15v20a3 3 0 0 0 2 3Z" />
-      <path fill="var(--brand-g-green)" d="M35 38h7a3 3 0 0 0 2-3V15l-9 7Z" />
-      <path fill="var(--brand-g-yellow)" d="M35 12v10l9-7v-3c0-3.7-4.2-5.8-7.2-3.6Z" />
-      <path fill="var(--brand-g-red)" d="M13 22V12l11 8.3L35 12v10l-11 8.3Z" />
-      <path fill="var(--brand-g-darkred)" d="M4 12v3l9 7V12l-1.8-1.6C8.2 8.2 4 10.3 4 12Z" />
-    </svg>
-  );
-}
+import { GmailIcon, LinkedinIcon, WhatsappIcon } from "@/components/social-icons";
 
 const badges = [
-  { label: "Email", href: `mailto:${profile.email}`, pos: "left-[6%] top-[4%]", delay: "0s", shape: "rounded-full", Icon: () => <GmailIcon /> },
+  { label: "Email", href: `mailto:${profile.email}`, pos: "left-[6%] top-[4%]", delay: "0s", shape: "rounded-full", Icon: () => <GmailIcon className="size-full" /> },
   { label: "WhatsApp", href: profile.whatsapp, pos: "right-[2%] top-[30%]", delay: "-1.6s", shape: "rounded-[38%]", Icon: () => <WhatsappIcon className="size-full text-[var(--brand-whatsapp)]" /> },
   { label: "LinkedIn", href: profile.linkedin, pos: "left-[22%] bottom-[0%]", delay: "-3.2s", shape: "rounded-[30%] rotate-12", Icon: () => <LinkedinIcon className="size-full -rotate-12 text-[var(--brand-linkedin)]" /> },
 ];
