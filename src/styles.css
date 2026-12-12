@@ -196,11 +196,6 @@ body {
 @utility shadow-soft {
   box-shadow: var(--shadow-soft);
 }
-/* Soft edge so the portrait melts into the page colour instead of a hard ring. */
-@utility mask-fade-circle {
-  -webkit-mask-image: radial-gradient(circle closest-side, #000 58%, transparent 100%);
-  mask-image: radial-gradient(circle closest-side, #000 58%, transparent 100%);
-}
 @utility signature-ink {
   color: var(--primary-foreground);
   text-shadow:
