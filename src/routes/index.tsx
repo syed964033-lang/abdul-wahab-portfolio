@@ -6,7 +6,7 @@ import { SiteHeader } from "@/components/site-header";
 import { LinkedinIcon, WhatsappIcon } from "@/components/social-icons";
 import { profile } from "@/lib/profile";
 
-const title = "Abdul Wahab — Student & Web Developer";
+const title = "Abdul Wahab — Portfolio";
 const description =
   "Portfolio of Abdul Wahab, a student and web developer building fast, clean and modern websites that look great on every screen.";
 
@@ -93,7 +93,7 @@ function Index() {
               style={{ animationDelay: "0.1s" }}
             >
               <span className="animate-ring size-2 rounded-full bg-primary" />
-              {profile.role} · Portfolio
+              Portfolio
             </p>
 
             <h1 className="animate-rise mt-8" style={{ animationDelay: "0.25s" }}>
