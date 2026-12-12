@@ -31,18 +31,18 @@ export function WhatsappIcon(props: SVGProps<SVGSVGElement>) {
 }
 
 const items = [
-  { label: "LinkedIn", href: profile.linkedin, Icon: LinkedinIcon, color: "text-[var(--brand-linkedin)]" },
-  { label: "WhatsApp", href: profile.whatsapp, Icon: WhatsappIcon, color: "text-[var(--brand-whatsapp)]" },
+  { label: "LinkedIn", href: profile.linkedin, Icon: LinkedinIcon },
+  { label: "WhatsApp", href: profile.whatsapp, Icon: WhatsappIcon },
 ];
 
 /** Branded header badges share the same logos as the floating contact badges. */
 export function SocialLinks({ className, large = false, branded = false }: { className?: string; large?: boolean; branded?: boolean }) {
   const links = branded
-    ? [...items, { label: "Gmail", href: `mailto:${profile.email}`, Icon: GmailIcon, color: "" }]
+    ? [...items, { label: "Gmail", href: `mailto:${profile.email}`, Icon: GmailIcon }]
     : items;
   return (
     <ul className={cn("flex items-center gap-2", className)}>
-      {links.map(({ label, href, Icon, color }, i) => (
+      {links.map(({ label, href, Icon }, i) => (
         <li key={label}>
           <a
             href={href}
@@ -53,7 +53,8 @@ export function SocialLinks({ className, large = false, branded = false }: { cla
             style={{ animationDelay: `${i * 0.8}s` }}
             className={cn(
               "grid shrink-0 place-items-center rounded-full transition-transform duration-300 hover:-translate-y-1 hover:rotate-12 hover:scale-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
-              branded ? cn("bg-card shadow-soft", color) : "animate-ring bg-sky-gradient shadow-soft text-primary-foreground",
+              "animate-ring bg-sky-gradient shadow-soft text-primary-foreground",
+              branded && "[&_svg_path]:fill-current",
               large ? "size-12" : "size-9 sm:size-10",
             )}
           >
