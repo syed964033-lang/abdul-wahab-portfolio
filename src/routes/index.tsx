@@ -5,7 +5,7 @@ import { Reveal } from "@/components/reveal";
 import { SiteHeader } from "@/components/site-header";
 import { LinkedinIcon, WhatsappIcon } from "@/components/social-icons";
 import { profile } from "@/lib/profile";
-import introVideo from "@/assets/intro_background.mp4.asset.json";
+import introVideo from "@/assets/profile_video.mp4.asset.json";
 
 const title = "Abdul Wahab — Portfolio";
 const description =
