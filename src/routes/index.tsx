@@ -90,21 +90,27 @@ function Index() {
         <section className="relative flex min-h-svh items-center justify-center px-5 pb-20 pt-32">
           <div className="relative mx-auto flex max-w-5xl flex-col items-center text-center">
             <div
-              className="animate-rise relative mb-8 rounded-full p-1.5 bg-sky-gradient shadow-sky"
+              className="animate-rise relative mb-8 size-52 sm:size-64"
               style={{ animationDelay: "0.1s" }}
             >
-              <div className="size-40 overflow-hidden rounded-full border-4 border-background sm:size-52">
-                <video
-                  className="size-full object-cover"
-                  src={introVideo.url}
-                  autoPlay
-                  muted
-                  loop
-                  playsInline
-                  preload="auto"
-                  aria-label="Syed Abdul Wahab"
-                />
-              </div>
+              <div
+                aria-hidden="true"
+                className="absolute inset-[-16%] rounded-full bg-primary-glow/45 blur-3xl"
+              />
+              <div
+                aria-hidden="true"
+                className="absolute inset-[8%] rounded-full bg-primary/15 blur-2xl"
+              />
+              <video
+                className="mask-fade-circle relative size-full rounded-full object-cover"
+                src={introVideo.url}
+                autoPlay
+                muted
+                loop
+                playsInline
+                preload="auto"
+                aria-label="Syed Abdul Wahab"
+              />
             </div>
 
             <h1 className="animate-rise" style={{ animationDelay: "0.25s" }}>
