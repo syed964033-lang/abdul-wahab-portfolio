@@ -90,7 +90,7 @@ function Index() {
         <section className="relative flex min-h-svh items-center justify-center px-5 pb-20 pt-32">
           <div className="relative mx-auto flex max-w-5xl flex-col items-center text-center">
             <div
-              className="animate-rise relative mb-8 size-52 sm:size-64"
+              className="animate-rise relative mb-8 size-52 sm:size-64 lg:size-80 2xl:size-96"
               style={{ animationDelay: "0.1s" }}
             >
               <div
