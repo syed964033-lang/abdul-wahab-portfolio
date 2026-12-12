@@ -88,15 +88,8 @@ function Index() {
         {/* Intro */}
         <section className="relative flex min-h-svh items-center justify-center px-5 pb-20 pt-32">
           <div className="relative mx-auto flex max-w-5xl flex-col items-center text-center">
-            <p
-              className="animate-rise inline-flex items-center gap-2 rounded-full border border-border bg-background/80 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-muted-foreground backdrop-blur sm:text-sm"
-              style={{ animationDelay: "0.1s" }}
-            >
-              <span className="animate-ring size-2 rounded-full bg-primary" />
-              Portfolio
-            </p>
 
-            <h1 className="animate-rise mt-8" style={{ animationDelay: "0.25s" }}>
+            <h1 className="animate-rise" style={{ animationDelay: "0.25s" }}>
               <BrandName className="text-[clamp(2.5rem,12vw,9rem)]" />
             </h1>
 
