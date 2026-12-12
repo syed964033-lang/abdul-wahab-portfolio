@@ -5,6 +5,7 @@ import { Reveal } from "@/components/reveal";
 import { SiteHeader } from "@/components/site-header";
 import { LinkedinIcon, WhatsappIcon } from "@/components/social-icons";
 import { profile } from "@/lib/profile";
+import introVideo from "@/assets/intro_background.mp4.asset.json";
 
 const title = "Abdul Wahab — Portfolio";
 const description =
@@ -87,6 +88,18 @@ function Index() {
       <main>
         {/* Intro */}
         <section className="relative flex min-h-svh items-center justify-center px-5 pb-20 pt-32">
+          <div aria-hidden="true" className="absolute inset-0 -z-10 overflow-hidden">
+            <video
+              className="size-full object-cover"
+              src={introVideo.url}
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload="auto"
+            />
+            <div className="bg-video-veil absolute inset-0" />
+          </div>
           <div className="relative mx-auto flex max-w-5xl flex-col items-center text-center">
 
             <h1 className="animate-rise" style={{ animationDelay: "0.25s" }}>

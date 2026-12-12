@@ -190,6 +190,15 @@ body {
 @utility bg-page-wash {
   background-color: var(--background);
 }
+/* Light veil over the intro video: keeps text readable and fades into the page colour. */
+@utility bg-video-veil {
+  background-image: linear-gradient(
+    to bottom,
+    color-mix(in oklab, var(--background) 55%, transparent) 0%,
+    color-mix(in oklab, var(--background) 35%, transparent) 45%,
+    var(--background) 100%
+  );
+}
 @utility shadow-sky {
   box-shadow: var(--shadow-sky);
 }
