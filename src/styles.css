@@ -227,6 +227,19 @@ body {
   backdrop-filter: blur(18px) saturate(1.2);
   mask-image: linear-gradient(to bottom, black 0%, black 50%, transparent 100%);
 }
+/* Soft blurred veil behind the footer: page colour that fades out upward, so the footer has no edge. */
+@utility foot-veil {
+  animation: veil-in 1.1s ease both;
+  height: 150%;
+  background-image: linear-gradient(
+    to top,
+    color-mix(in oklab, var(--background) 92%, transparent) 0%,
+    color-mix(in oklab, var(--background) 70%, transparent) 55%,
+    transparent 100%
+  );
+  backdrop-filter: blur(18px) saturate(1.2);
+  mask-image: linear-gradient(to top, black 0%, black 50%, transparent 100%);
+}
 @utility animate-blur-in {
   animation: blur-in 1.1s cubic-bezier(0.2, 0.7, 0.2, 1) both;
 }
