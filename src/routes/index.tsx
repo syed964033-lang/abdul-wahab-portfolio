@@ -110,6 +110,11 @@ function Index() {
                 playsInline
                 preload="auto"
                 aria-label="Syed Abdul Wahab"
+                onCanPlay={(e) => {
+                  const v = e.currentTarget;
+                  v.playbackRate = 1.5;
+                  v.currentTime = 3.5;
+                }}
               />
             </div>
 
