@@ -6,7 +6,7 @@ import { Reveal } from "@/components/reveal";
 import { SiteHeader } from "@/components/site-header";
 import { LinkedinIcon, WhatsappIcon } from "@/components/social-icons";
 import { profile } from "@/lib/profile";
-import introVideo from "@/assets/profile_video_v3.mp4.asset.json";
+import introVideo from "@/assets/profile_video_v4.mp4.asset.json";
 
 const title = "Abdul Wahab — Portfolio";
 const description =
@@ -86,8 +86,7 @@ function Index() {
   useEffect(() => {
     const v = videoRef.current;
     if (!v) return;
-    v.playbackRate = 1.5;
-    if (v.currentTime < 3) v.currentTime = 3.5;
+    v.playbackRate = 1.25;
   }, []);
 
   return (
@@ -100,7 +99,7 @@ function Index() {
         <section className="relative flex min-h-svh items-center justify-center px-5 pb-20 pt-32">
           <div className="relative mx-auto flex max-w-5xl flex-col items-center text-center">
             <div
-              className="animate-rise relative mb-8 size-52 sm:size-64 lg:size-80 2xl:size-96"
+              className="animate-rise relative mb-6 size-36 sm:size-44 lg:size-52 2xl:size-56"
               style={{ animationDelay: "0.1s" }}
             >
               <div
@@ -112,7 +111,7 @@ function Index() {
                 className="absolute inset-[8%] rounded-full bg-primary/15 blur-2xl"
               />
               <video
-                className="mask-fade-circle relative size-full rounded-full object-cover"
+                className="mask-fade-circle relative size-full scale-[1.03] rounded-full object-cover blur-[1.5px]"
                 src={introVideo.url}
                 autoPlay
                 muted
