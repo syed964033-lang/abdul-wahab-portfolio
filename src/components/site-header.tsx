@@ -16,9 +16,9 @@ export function SiteHeader() {
         <Link
           to="/"
           aria-label="Abdul Wahab, home"
-          className="rounded-full px-1 py-1 transition-transform duration-300 hover:scale-105"
+          className="translate-y-1.5 rounded-full px-1 py-1 transition-transform duration-300 hover:scale-105"
         >
-          <BrandName className="text-2xl lg:text-[1.75rem]" />
+          <BrandName className="text-[1.75rem] lg:text-[2rem]" />
         </Link>
 
         <a

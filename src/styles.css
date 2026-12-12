@@ -370,7 +370,7 @@ body {
 
 @utility orbit-badge {
   box-shadow: 0 4px 16px -10px color-mix(in oklab, var(--foreground) 14%, transparent);
-  animation: orbit-drift 18s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+  animation: orbit-drift 11s cubic-bezier(0.45, 0, 0.55, 1) infinite;
   will-change: translate;
   transition: scale 0.3s ease;
   &:hover { scale: 1.12; }

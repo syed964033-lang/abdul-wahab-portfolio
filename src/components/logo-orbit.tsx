@@ -16,8 +16,8 @@ function GmailIcon() {
 
 const badges = [
   { label: "Email", href: `mailto:${profile.email}`, pos: "left-[6%] top-[4%]", delay: "0s", shape: "rounded-full", Icon: () => <GmailIcon /> },
-  { label: "WhatsApp", href: profile.whatsapp, pos: "right-[2%] top-[30%]", delay: "-6s", shape: "rounded-[38%]", Icon: () => <WhatsappIcon className="size-full text-[var(--brand-whatsapp)]" /> },
-  { label: "LinkedIn", href: profile.linkedin, pos: "left-[22%] bottom-[0%]", delay: "-12s", shape: "rounded-[30%] rotate-12", Icon: () => <LinkedinIcon className="size-full -rotate-12 text-[var(--brand-linkedin)]" /> },
+  { label: "WhatsApp", href: profile.whatsapp, pos: "right-[2%] top-[30%]", delay: "-3.7s", shape: "rounded-[38%]", Icon: () => <WhatsappIcon className="size-full text-[var(--brand-whatsapp)]" /> },
+  { label: "LinkedIn", href: profile.linkedin, pos: "left-[22%] bottom-[0%]", delay: "-7.4s", shape: "rounded-[30%] rotate-12", Icon: () => <LinkedinIcon className="size-full -rotate-12 text-[var(--brand-linkedin)]" /> },
 ];
 
 /** Logo in a white disc with contact badges floating around it, as in the intro clip. */
