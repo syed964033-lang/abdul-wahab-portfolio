@@ -88,8 +88,14 @@ function Index() {
         {/* Intro */}
         <section className="relative flex min-h-svh items-center justify-center px-5 pb-20 pt-32">
           <div className="relative mx-auto flex max-w-5xl flex-col items-center text-center">
-            <h1 className="animate-rise" style={{ animationDelay: "0.25s" }}>
-              <BrandName className="text-[clamp(2.5rem,12vw,9rem)]" />
+            <h1 className="animate-rise flex flex-col items-center gap-4 font-display tracking-normal" style={{ animationDelay: "0.25s" }}>
+              <span className="font-sans text-xl font-medium text-muted-foreground sm:text-2xl">
+                {profile.signature}
+              </span>
+              <span className="text-5xl font-semibold leading-[1.12] text-foreground sm:text-7xl lg:text-8xl">
+                <span className="block sm:inline">{profile.firstName}</span>{" "}
+                <span className="block sm:inline">{profile.lastName}</span>
+              </span>
             </h1>
 
             <p
