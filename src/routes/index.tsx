@@ -4,7 +4,7 @@ import { BrandName } from "@/components/brand-name";
 import { Reveal } from "@/components/reveal";
 import { LogoOrbit } from "@/components/logo-orbit";
 import { SiteHeader } from "@/components/site-header";
-import { LinkedinIcon, WhatsappIcon } from "@/components/social-icons";
+import { FooterContactLinks, LinkedinIcon, WhatsappIcon } from "@/components/social-icons";
 import { profile } from "@/lib/profile";
 
 const title = "Abdul Wahab — Portfolio";
@@ -270,6 +270,7 @@ function Index() {
         <div aria-hidden="true" className="foot-veil pointer-events-none absolute inset-x-0 bottom-0 -z-10" />
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-center gap-3 text-center">
           <BrandName className="text-2xl sm:text-3xl" />
+          <FooterContactLinks />
           <p className="text-sm text-muted-foreground">
             © {new Date().getFullYear()} Abdul Wahab. All rights reserved.
           </p>

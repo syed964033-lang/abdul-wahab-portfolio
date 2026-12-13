@@ -35,6 +35,33 @@ const items = [
   { label: "WhatsApp", href: profile.whatsapp, Icon: WhatsappIcon },
 ];
 
+/** Smaller, stationary versions of the intro's contact badges. */
+export function FooterContactLinks() {
+  const links = [
+    { label: "Gmail", href: `mailto:${profile.email}`, Icon: GmailIcon, shape: "rounded-full", color: "" },
+    { label: "LinkedIn", href: profile.linkedin, Icon: LinkedinIcon, shape: "rounded-[30%] rotate-12", color: "-rotate-12 text-[var(--brand-linkedin)]" },
+    { label: "WhatsApp", href: profile.whatsapp, Icon: WhatsappIcon, shape: "rounded-[38%]", color: "text-[var(--brand-whatsapp)]" },
+  ];
+  return (
+    <ul className="flex items-center justify-center gap-4">
+      {links.map(({ label, href, Icon, shape, color }) => (
+        <li key={label}>
+          <a
+            href={href}
+            target={href.startsWith("mailto:") ? undefined : "_blank"}
+            rel="noopener noreferrer"
+            aria-label={label}
+            title={label}
+            className={cn("contact-badge-shadow grid size-10 place-items-center bg-card p-2.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring", shape)}
+          >
+            <Icon className={cn("size-full", color)} />
+          </a>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 /** Branded header badges share the same logos as the floating contact badges. */
 export function SocialLinks({ className, large = false, branded = false }: { className?: string; large?: boolean; branded?: boolean }) {
   const links = branded
