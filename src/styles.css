@@ -370,14 +370,20 @@ body {
 
 @utility orbit-badge {
   box-shadow: 0 12px 30px -14px color-mix(in oklab, var(--foreground) 35%, transparent);
-  animation: orbit-drift 9s ease-in-out infinite;
+  animation: orbit-drift 6s cubic-bezier(0.45, 0, 0.55, 1) infinite;
   transition: scale 0.3s ease;
+  will-change: translate;
   &:hover { scale: 1.12; }
 }
 
 @keyframes orbit-drift {
-  0%, 100% { translate: 0 0; }
-  25% { translate: 14px -10px; }
+  0% { translate: 0 0; }
+  12.5% { translate: 8px -9px; }
+  25% { translate: 15px -6px; }
+  37.5% { translate: 13px 5px; }
   50% { translate: 4px 12px; }
-  75% { translate: -12px -4px; }
+  62.5% { translate: -7px 9px; }
+  75% { translate: -12px -1px; }
+  87.5% { translate: -6px -8px; }
+  100% { translate: 0 0; }
 }
