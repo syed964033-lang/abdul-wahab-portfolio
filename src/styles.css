@@ -369,6 +369,12 @@ body {
 }
 
 @utility orbit-badge {
+  --badge-travel-x: 16px;
+  --badge-travel-y: 12px;
+  @media (min-width: 640px) {
+    --badge-travel-x: 24px;
+    --badge-travel-y: 16px;
+  }
   box-shadow: 0 12px 30px -14px color-mix(in oklab, var(--foreground) 35%, transparent);
   animation: orbit-drift 6s cubic-bezier(0.45, 0, 0.55, 1) infinite;
   transition: scale 0.3s ease;
@@ -378,12 +384,8 @@ body {
 
 @keyframes orbit-drift {
   0% { translate: 0 0; }
-  12.5% { translate: 8px -9px; }
-  25% { translate: 15px -6px; }
-  37.5% { translate: 13px 5px; }
-  50% { translate: 4px 12px; }
-  62.5% { translate: -7px 9px; }
-  75% { translate: -12px -1px; }
-  87.5% { translate: -6px -8px; }
+  25% { translate: var(--badge-travel-x) calc(-1 * var(--badge-travel-y)); }
+  50% { translate: 0 0; }
+  75% { translate: calc(-1 * var(--badge-travel-x)) var(--badge-travel-y); }
   100% { translate: 0 0; }
 }
